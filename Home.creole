@@ -1,0 +1,64 @@
+Welcome to the Spyder wiki!
+
+<manifest versionCode="2028" versionName="2028" package="com.sec.android.app.sbrowser.webapk.w73d51c6b9c40caa662d1e689566e7b5d1" platformBuildVersionCode="27" platformBuildVersionName="8.1.0">
+<uses-permission name="android.permission.VIBRATE"/>
+<uses-sdk minSdkVersion="21" targetSdkVersion="26"/>
+<application label="Android Open Source Project" icon="res/mipmap-xxhdpi-v4/ic_launcher.xml" allowBackup="false" supportsRtl="true">
+<activity theme="Theme.Translucent.NoTitleBar" name="org.chromium.webapk.shell_apk.h2o.H2OTransparentLauncherActivity" excludeFromRecents="true" relinquishTaskIdentity="true">
+<intent-filter>
+<action name="android.nfc.action.NDEF_DISCOVERED"/>
+<category name="android.intent.category.DEFAULT"/>
+<data scheme="https" host="webapk-test.internet.apps.samsung.com" pathPrefix="/v3"/>
+</intent-filter>
+<intent-filter>
+<action name="android.intent.action.VIEW"/>
+<category name="android.intent.category.DEFAULT"/>
+<category name="android.intent.category.BROWSABLE"/>
+<category name="android.intent.category.WEBAPK"/>
+<data scheme="https" host="source.android.com" pathPrefix="/"/>
+</intent-filter>
+</activity>
+<activity theme="Theme.Translucent.NoTitleBar" name="org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity" relinquishTaskIdentity="true">
+<intent-filter>
+<action name="android.intent.action.MAIN"/>
+<category name="android.intent.category.LAUNCHER"/>
+</intent-filter>
+</activity>
+<activity theme="Theme.Translucent.NoTitleBar" name="org.chromium.webapk.shell_apk.h2o.ShipActivity" exported="true" launchMode="2"/>
+<activity theme="Theme.Translucent.NoTitleBar" name="org.chromium.webapk.shell_apk.h2o.H2OMainActivity" enabled="false" excludeFromRecents="true">
+<intent-filter>
+<action name="android.intent.action.MAIN"/>
+<category name="android.intent.category.LAUNCHER"/>
+</intent-filter>
+</activity>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.shellApkVersion" value="6"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.runtimeHost" value="com.sec.android.app.sbrowser"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.runtimeHostApplicationName" value="Samsung Internet"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.startUrl" value="https://source.android.com/"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.scope" value="https://source.android.com/"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.displayMode" value="standalone"/>
+<meta-data name="org.chromium.content_public.common.orientation" value="portrait"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.themeColor" value="-8863145L"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.backgroundColor" value="-1L"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.iconId" resource="app_icon"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.name" value="Android Open Source Project"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.shortName" value="Android Open Source Project"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.webappId" value="w73d51c6b9c40caa662d1e689566e7b5d1"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.splashId" resource="splash_image"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.iconUrlsAndIconMurmur2Hashes" value="https://source.android.com/_pwa/androidsource/icons/icon-192x192.png 7325191187691288285"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.webManifestUrl" value="https://source.android.com/_pwa/androidsource/manifest.json"/>
+<meta-data name="com.sec.terrace.browser.webapk.shell_apk.badgeIconId" resource="badge_icon"/>
+<meta-data name="com.sec.terrace.browser.webapp_icon_adaptive" value="false"/>
+<service name="org.chromium.webapk.shell_apk.WebApkServiceFactory" exported="true">
+<intent-filter>
+<action name="android.intent.action.MAIN"/>
+<category name="android.intent.category.WEBAPK_API"/>
+</intent-filter>
+</service>
+<service name="org.chromium.webapk.shell_apk.IdentityService" exported="true">
+<intent-filter>
+<action name="org.webapk.IDENTITY_SERVICE_API"/>
+</intent-filter>
+</service>
+</application>
+</manifest>
